@@ -1,0 +1,13 @@
+# Dependências diretas dos scripts executados pelos docker-compose.
+# GDAL/OGR, PROJ e GEOS são fornecidos pela imagem osgeo/gdal.
+numpy==1.22.4
+pandas==1.4.4
+PyYAML==6.0.1
+geopandas==0.9.0
+rasterio==1.3.6
+Fiona==1.8.22
+pyproj==3.4.1
+Shapely==1.8.5.post1
+scipy==1.8.1
+openpyxl==3.1.2
+psutil==5.9.0
